@@ -1,0 +1,23 @@
+<header class="header">
+  <div class="header-container">
+    <a routerLink="/" class="logo">
+      <span class="logo-text">TechSolutions</span>
+    </a>
+
+    <nav class="nav">
+      @if (authService.isAuthenticated()) {
+        <a routerLink="/customers" routerLinkActive="active" class="nav-link">
+          Customers
+        </a>
+        <div class="user-menu">
+          <span class="user-email">{{ authService.currentUser()?.email }}</span>
+          <button class="btn btn-logout" (click)="logout()">Logout</button>
+        </div>
+      } @else {
+        <a routerLink="/login" routerLinkActive="active" class="nav-link">Login</a>
+        <a routerLink="/register" routerLinkActive="active" class="nav-link btn-register">Register</a>
+      }
+    </nav>
+  </div>
+</header>
+

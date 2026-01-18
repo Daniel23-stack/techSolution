@@ -1,0 +1,11 @@
+D:\_projects\TechSolutions\TechSolutions.Domain\bin\Debug\net8.0\TechSolutions.Domain.deps.json
+D:\_projects\TechSolutions\TechSolutions.Domain\bin\Debug\net8.0\TechSolutions.Domain.dll
+D:\_projects\TechSolutions\TechSolutions.Domain\bin\Debug\net8.0\TechSolutions.Domain.pdb
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.AssemblyInfoInputs.cache
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.AssemblyInfo.cs
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.csproj.CoreCompileInputs.cache
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.dll
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\refint\TechSolutions.Domain.dll
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\TechSolutions.Domain.pdb
+D:\_projects\TechSolutions\TechSolutions.Domain\obj\Debug\net8.0\ref\TechSolutions.Domain.dll

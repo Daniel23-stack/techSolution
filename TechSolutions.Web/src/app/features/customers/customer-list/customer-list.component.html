@@ -1,0 +1,87 @@
+<div class="customer-list-container">
+  <div class="header">
+    <h2>Customers</h2>
+    <a routerLink="create" class="btn btn-primary">Add Customer</a>
+  </div>
+
+  <div class="search-bar">
+    <input 
+      type="text" 
+      [(ngModel)]="searchTerm" 
+      placeholder="Search customers..."
+      class="search-input"
+      (keyup.enter)="onSearch()"
+    />
+    <button class="btn btn-secondary" (click)="onSearch()">Search</button>
+  </div>
+
+  @if (errorMessage()) {
+    <div class="alert alert-error">{{ errorMessage() }}</div>
+  }
+
+  @if (isLoading()) {
+    <div class="loading">Loading customers...</div>
+  } @else {
+    <div class="table-container">
+      <table class="customer-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Company</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (customer of customers(); track customer.id) {
+            <tr>
+              <td>
+                <a [routerLink]="[customer.id]">{{ customer.name }}</a>
+              </td>
+              <td>{{ customer.email }}</td>
+              <td>{{ customer.phone || '-' }}</td>
+              <td>{{ customer.company || '-' }}</td>
+              <td>
+                <span class="status-badge" [class]="getStatusClass(customer.status)">
+                  {{ getStatusText(customer.status) }}
+                </span>
+              </td>
+              <td class="actions">
+                <a [routerLink]="[customer.id]" class="btn btn-sm btn-info">View</a>
+                <a [routerLink]="[customer.id, 'edit']" class="btn btn-sm btn-warning">Edit</a>
+                <button class="btn btn-sm btn-danger" (click)="deleteCustomer(customer.id)">Delete</button>
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="6" class="no-data">No customers found</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+
+    @if (totalPages() > 1) {
+      <div class="pagination">
+        <button 
+          class="btn btn-sm" 
+          [disabled]="pageNumber() === 1"
+          (click)="onPageChange(pageNumber() - 1)"
+        >
+          Previous
+        </button>
+        <span class="page-info">Page {{ pageNumber() }} of {{ totalPages() }} ({{ totalCount() }} total)</span>
+        <button 
+          class="btn btn-sm" 
+          [disabled]="pageNumber() === totalPages()"
+          (click)="onPageChange(pageNumber() + 1)"
+        >
+          Next
+        </button>
+      </div>
+    }
+  }
+</div>
+

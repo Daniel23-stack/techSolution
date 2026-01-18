@@ -1,0 +1,75 @@
+<div class="customer-details-container">
+  <div class="header">
+    <h2>Customer Details</h2>
+    <a routerLink="/customers" class="btn btn-secondary">Back to List</a>
+  </div>
+
+  @if (errorMessage()) {
+    <div class="alert alert-error">{{ errorMessage() }}</div>
+  }
+
+  @if (isLoading()) {
+    <div class="loading">Loading customer...</div>
+  } @else if (customer()) {
+    <div class="customer-card">
+      <div class="customer-header">
+        <div class="customer-info">
+          <h3>{{ customer()!.name }}</h3>
+          <span class="status-badge" [class]="getStatusClass(customer()!.status)">
+            {{ getStatusText(customer()!.status) }}
+          </span>
+        </div>
+        <div class="customer-actions">
+          <a [routerLink]="['edit']" class="btn btn-warning">Edit</a>
+          <button class="btn btn-danger" (click)="deleteCustomer()">Delete</button>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <label>Email</label>
+          <span>{{ customer()!.email }}</span>
+        </div>
+
+        <div class="detail-item">
+          <label>Phone</label>
+          <span>{{ customer()!.phone || '-' }}</span>
+        </div>
+
+        <div class="detail-item">
+          <label>Company</label>
+          <span>{{ customer()!.company || '-' }}</span>
+        </div>
+
+        <div class="detail-item">
+          <label>Date of Birth</label>
+          <span>{{ customer()!.dateOfBirth ? (customer()!.dateOfBirth | date:'mediumDate') : '-' }}</span>
+        </div>
+
+        <div class="detail-item full-width">
+          <label>Address</label>
+          <span>{{ customer()!.address || '-' }}</span>
+        </div>
+
+        <div class="detail-item full-width">
+          <label>Notes</label>
+          <span class="notes">{{ customer()!.notes || '-' }}</span>
+        </div>
+      </div>
+
+      <div class="metadata">
+        <div class="meta-item">
+          <label>Created</label>
+          <span>{{ customer()!.createdAt | date:'medium' }}</span>
+        </div>
+        @if (customer()!.updatedAt) {
+          <div class="meta-item">
+            <label>Last Updated</label>
+            <span>{{ customer()!.updatedAt | date:'medium' }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  }
+</div>
+

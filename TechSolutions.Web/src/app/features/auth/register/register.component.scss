@@ -1,0 +1,11 @@
+@import '../login/login.component.scss';
+
+.form-row {
+  display: flex;
+  gap: 15px;
+
+  .form-group {
+    flex: 1;
+  }
+}
+

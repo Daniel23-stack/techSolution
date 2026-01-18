@@ -1,0 +1,15 @@
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.csproj.AssemblyReference.cache
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.AssemblyInfoInputs.cache
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.AssemblyInfo.cs
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.csproj.CoreCompileInputs.cache
+D:\_projects\TechSolutions\TechSolutions.Application\bin\Debug\net8.0\TechSolutions.Application.deps.json
+D:\_projects\TechSolutions\TechSolutions.Application\bin\Debug\net8.0\TechSolutions.Application.dll
+D:\_projects\TechSolutions\TechSolutions.Application\bin\Debug\net8.0\TechSolutions.Application.pdb
+D:\_projects\TechSolutions\TechSolutions.Application\bin\Debug\net8.0\TechSolutions.Domain.dll
+D:\_projects\TechSolutions\TechSolutions.Application\bin\Debug\net8.0\TechSolutions.Domain.pdb
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolu.C4938C48.Up2Date
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.dll
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\refint\TechSolutions.Application.dll
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\TechSolutions.Application.pdb
+D:\_projects\TechSolutions\TechSolutions.Application\obj\Debug\net8.0\ref\TechSolutions.Application.dll
